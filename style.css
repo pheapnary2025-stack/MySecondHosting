@@ -1,0 +1,59 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+}
+.Gallery{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+.Gallery img{
+    width: 100%;
+}
+.link{
+    margin: 20px;
+    text-align: center;
+
+}
+.link a{
+    /* margin: 5px; */
+    font-size: 120%;
+    /* background-color: aqua; */
+    padding: 5px 10px;
+    text-decoration: none;
+}
+.active{
+    background-color:black;
+    color: white;
+}
+.contact {
+    width: 500px;
+    margin: 60px auto;
+}
+.contact h2 {
+    text-align: center;
+}
+.input {
+    margin: 10px 0px;
+}
+.input input {
+    width: 100%;
+    padding: 5px 10px;
+    outline: none;
+    border: none;
+    border-bottom: 1px solid red;
+}
+button {
+    width: 104%;
+    border: none;
+    padding: none;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
+button:hover {
+    background-color: blueviolet;
+}
+
+input:hover {
+    border-bottom: 1px solid blueviolet;
+}
